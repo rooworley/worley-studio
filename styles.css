@@ -144,8 +144,14 @@ dd { margin: 0; font-weight: 650; }
 .label { color: var(--rust); margin-bottom: 14px; }
 .gallery .label { margin-top: 28px; }
 .biography { align-items: center; grid-template-columns: .85fr 1.15fr; gap: 8vw; }
-.biography img { width: 100%; max-height: 660px; object-fit: cover; object-position: 50% 26%; border-radius: 48% 48% 6px 6px / 38% 38% 6px 6px; }
+.portraits > img { width: 100%; aspect-ratio: 1 / 1.09; max-height: 552px; object-fit: cover; object-position: 50% 12%; border-radius: 48% 48% 6px 6px / 38% 38% 6px 6px; }
 .biography > div { max-width: 600px; }
+.portraits { width: 100%; }
+.assistant { display: flex; gap: 20px; align-items: center; margin-top: 22px; }
+.assistant img { border-radius: 50%; width: clamp(88px, 8vw, 124px); flex: none; }
+.assistant h3 { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 34px; }
+.assistant h3 span { color: var(--rust); font: 650 11px/1.4 var(--body); letter-spacing: .13em; text-transform: uppercase; }
+.biography .assistant p { margin: 4px 0 0; font-size: 15px; line-height: 1.45; }
 .biography h2 { margin-bottom: 26px; }
 .split { grid-template-columns: 2fr 3fr; }
 #process, #faq { border-top: 1px solid var(--line); }
@@ -199,7 +205,7 @@ dd { margin: 0; font-weight: 650; }
   .lead { max-width: 46vw; }
   .split { grid-template-columns: 1fr; gap: 34px; }
   .biography { gap: 5vw; }
-  .biography img { aspect-ratio: 3/4; }
+  .portraits > img { aspect-ratio: 3/4; }
   #navigation { gap: 20px; }
 }
 @media (max-width: 800px) {
@@ -213,7 +219,9 @@ dd { margin: 0; font-weight: 650; }
   .services article + article { border: 0; border-top: 1px solid var(--line); padding-top: 30px; }
   .services p { max-width: 45ch; }
   .pair, .biography { grid-template-columns: 1fr; gap: 46px; }
-  .biography img { max-width: 390px; margin: auto; }
+  .biography > .portraits { max-width: 390px; margin: auto; }
+  .portraits > img { aspect-ratio: 1 / 1.09; }
+  .assistant { gap: 14px; margin-top: 16px; }
   .lead { max-width: 52vw; }
   .landscape h1 { font-size: 8.55vw; }
   .landscape { background-image: linear-gradient(90deg,#faf2dfea, #faf2dfbc 48%,transparent 81%),url("/rainier.webp"); background-position: 50% 50%; }
