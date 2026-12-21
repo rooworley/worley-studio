@@ -40,7 +40,7 @@ const trackedLinks = [
   ['fiverr.com', 'fiverr_click'],
   ['pinterest.com', 'pinterest_click'],
   ['nextdoor.com', 'nextdoor_click'],
-  ['rainy-resale-preview', 'portfolio_site_click'],
+  ['rainy-resale-mockup', 'portfolio_site_click'],
   ['/concepts', 'concepts_click'],
   ['#contact', 'start_project_click'],
   ['#services', 'services_click']

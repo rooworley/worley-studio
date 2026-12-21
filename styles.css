@@ -76,7 +76,7 @@ button, summary, select { cursor: pointer; }
 .button span, .outline span, .text-link span { font: 400 1.3em/1 Arial, sans-serif; }
 .text-link { gap: 11px; padding-block: 6px; border-bottom: 1px solid; }
 .landscape {
-  background: linear-gradient(90deg, #fbf4e6b5, #fbf4e659 38%, transparent 60%),
+  background: linear-gradient(90deg, #fbf4e6b5, #fbf4e68c 38%, transparent 60%),
               url("/rainier.webp") center 52% / cover no-repeat, #eee4d2;
   display: grid;
   align-items: center;
@@ -188,10 +188,14 @@ dd { margin: 0; font-weight: 650; }
 .studies > .button { margin-top: 56px; }
 .studies .study-grid { margin-top: 24px; }
 .studies .trade, .studies .cafe, .studies .study-card { font: 18px/1.55 "Hanken Grotesk",sans-serif; }
+@media (min-width: 1740px) {
+  .intro-copy, .mast-inner { width: min(86%,2100px); }
+  .landscape { background-image: linear-gradient(90deg,#fbf4e6b5, #fbf4e68c 40%,transparent 63%), url("/rainier.webp"); }
+}
 @media (max-width: 1000px) {
   :root { --edge: 5vw; }
   .services article { padding-inline: 18px; }
-  .landscape { background-position: 55% 50%; }
+  .landscape { background-position: 44% 50%; }
   .lead { max-width: 46vw; }
   .split { grid-template-columns: 1fr; gap: 34px; }
   .biography { gap: 5vw; }
@@ -211,18 +215,19 @@ dd { margin: 0; font-weight: 650; }
   .pair, .biography { grid-template-columns: 1fr; gap: 46px; }
   .biography img { max-width: 390px; margin: auto; }
   .lead { max-width: 52vw; }
-  .landscape { background-image: linear-gradient(90deg,#faf2dfea, #faf2df99 42%,transparent 76%),url("/rainier.webp"); }
+  .landscape h1 { font-size: 8.55vw; }
+  .landscape { background-image: linear-gradient(90deg,#faf2dfea, #faf2dfbc 48%,transparent 81%),url("/rainier.webp"); background-position: 50% 50%; }
 }
 @media (max-width: 650px) {
   :root { --edge: 6vw; }
   .landscape {
-    background: linear-gradient(to bottom,#faefda 0%,#faefda 38%,transparent 65%),
+    background: linear-gradient(to bottom,#faefda 0%,#faefda 47.5%,transparent 60%),
                 url("/rainier.webp") 83% bottom / auto 53% no-repeat, #faefda;
     display: block;
     min-height: 0;
   }
-  .intro-copy { padding: 48px 0 clamp(246px,60vw,328px); }
-  h1 { font-size: clamp(57px, 15.7vw, 91px); }
+  .intro-copy { padding: 48px 0 clamp(270px,62vw,341px); }
+  h1, .landscape h1 { font-size: clamp(56px, 15.7vw, 91px); }
   .lead { max-width: 27em; margin: 18px 0 25px; font-size: 19px; }
   .actions { gap: 20px; }
   .actions .button { min-height: 49px; padding-inline: 17px; gap: 12px; }
