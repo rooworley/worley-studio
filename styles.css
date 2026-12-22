@@ -330,3 +330,8 @@ dialog::backdrop{background:#0a211db3}dialog button{position:absolute;right:7px;
  .actions .button{padding-inline:12px}
 }
 @media(max-width:360px){.actions a{font-size:14px}.actions .button{gap:6px;padding-inline:9px}}
+
+/* Keep the original face and blend in only the retouched leash area. */
+.pup .bandana {
+  mask-image: radial-gradient(ellipse 15% 8% at 62% 63%, black 68%, transparent);
+}
