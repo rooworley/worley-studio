@@ -238,10 +238,10 @@
 }</script>
   <meta name="theme-color" content="#faf7ee">
   <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=portfolio3">
-  <script defer src="/studio.js?v=rainier2"></script>
+  <link rel="stylesheet" href="/styles.css?v=gilded1">
+  <script defer src="/studio.js?v=gilded1"></script>
 </head>
-<body id="top">
+<body id="top" class="studio-home">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="mast">
   <div class="container mast-inner">
@@ -337,9 +337,9 @@
 
   <section id="about" class="container section biography">
     <div class="portraits">
-      <img src="/brooke-worley-portrait.webp" alt="Brooke Worley" width="1086" height="1448" loading="lazy">
+      <div class="frame mainpic"><img src="/brooke-worley-portrait.webp" alt="Brooke Worley" width="1086" height="1448" loading="lazy"></div>
       <aside class="assistant" aria-label="Meet my office assistant">
-        <img src="/kow.jpg" alt="Kow in her green bandana at the park" width="408" height="408" loading="lazy">
+        <button class="frame pup" type="button" aria-label="Give Kow a treat" aria-haspopup="dialog"><img src="/kow.jpg" alt="Kow in her green bandana at the park" width="408" height="408" loading="lazy"></button>
         <div>
           <h3>Kow <span>Office Assistant</span></h3>
           <p>She schedules all walking meetings. Attendance is mandatory.</p>
@@ -436,5 +436,8 @@
     </nav>
   </div>
 </footer>
+<dialog id="treat" aria-label="A note from Kow"><form method="dialog"><button aria-label="Close">×</button></form>
+<svg viewBox="0 0 160 85" width="156" fill="none" stroke="currentColor" stroke-width="2"><path d="M0 69L42 25 59 42 86 10 152 70M32 37l10 -3 5 6 4 -4M71 28l11 -6 4 7 7 -4 10 1M8 73h145M32 80h94"/><g fill="currentColor" transform="translate(79 49) rotate(-10)"><ellipse rx="7" ry="5"/><circle cx="-5" cy="-6" r="2"/><circle cy="-9" r="2"/><circle cx="6" cy="-7" r="2"/></g></svg>
+<h3>Meeting confirmed.</h3><p>Kow has added a walk to your calendar.<br>It starts now. Bring snacks.</p><small>Just kidding. Your calendar is safe.</small></dialog>
 </body>
 </html>

@@ -258,3 +258,51 @@ dd { margin: 0; font-weight: 650; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.studio-home .mast{background:#123c34;color:#fff3d7}
+.studio-home .mast .signature img{filter:brightness(0) invert(.93) sepia(.25)}
+.studio-home #navigation .outline{border-color:#efce92}
+.studio-home #navigation a:hover{color:#ffda99}
+.studio-home .gallery{background:#efe2cf}
+.studio-home #about{background:#dae3d7;box-shadow:0 0 0 100vmax #dae3d7;color:var(--ink)}
+.frame{position:relative;display:block;filter:drop-shadow(3px 7px 6px #1b0b034a) drop-shadow(1px 2px 1px #1b0b0359);border:0;background:none;padding:0}
+.frame:after{content:'';position:absolute;inset:0;background-image:url("/portraits.webp");background-repeat:no-repeat;filter:saturate(.79)}
+.mainpic{width:94%;max-width:390px;aspect-ratio: .779;margin:auto}
+.frame img{position:absolute;object-fit:cover}
+.studio-home .mainpic:after{background-size:307.2% 125.65%;background-position:54.05% 81.34%}
+.studio-home .mainpic img{inset:6% 10%;width:80%;height:88%;border-radius:50%}
+.pup{width:clamp(100px,9vw,135px);aspect-ratio:1;flex:none}
+.studio-home .pup:after{background-size:365.71% 232.73%;background-position:96.24% 92.98%}
+.studio-home .pup img{width:80%;height:80%;inset:10%}
+.pup:hover{transform:rotate(-5deg)}
+.assistant{max-width:410px;margin:18px auto 0}
+dialog{color:#542b13;background:repeating-linear-gradient(177deg,#7941180c 0px,transparent 2px 6px),linear-gradient(105deg,#ce9259,#f6d59b,#dda768);padding:40px 30px;text-align:center;border:2px solid #b97f46;box-shadow:inset 0 0 0 4px #efcb95,inset 0 0 0 5px #815026,0 12px 35px #0005;border-radius:9px}
+dialog::backdrop{background:#0a211db3}dialog button{position:absolute;right:7px;top:2px;background:none;border:0;font-size:26px}dialog p{margin:15px 0}dialog small{font-size:12px}
+.studio-home #about { clip-path: inset(0 -100vmax); padding-block: max(54px,5vw); }
+.mainpic img { object-position:center 12%; }
+.landscape { position:relative; isolation:isolate; overflow:hidden; }
+/* cgordon8527, Pixabay Content License
+   https://pixabay.com/photos/frame-ornate-gold-picture-2546793/
+   Transparent PNG optimized for the web. Keep the four carved corners intact. */
+.landscape::after {
+  content:""; position:absolute; pointer-events:none;
+  --size:clamp(32px,4.5vw,84px);
+  inset:calc(-.21 * var(--size)) calc(-.27 * var(--size)) calc(-.31 * var(--size)) calc(-.23 * var(--size));
+  border:var(--size) solid transparent;
+  border-image:url("/gilt.webp") 270 260 280 260 round;
+  filter:drop-shadow(0 3px 3px #3e210c75);
+}
+@media(max-width:800px){
+  .mainpic{max-width:320px}.assistant{gap:12px}.pup{width:90px}
+  .landscape::after{--size:23px}
+  .intro-copy{padding-top:54px;width:calc(100% - 68px)}
+}
+@media(max-width:390px){.actions{gap:12px;flex-wrap:wrap}.actions .button{padding-inline:12px}}
+.pup {border-radius:50%}
+@media(max-width:420px){
+ .intro-copy{width:calc(100% - 56px)}
+ .landscape h1{font-size:15vw}
+ .actions{gap:12px;flex-wrap:wrap}
+ .actions .button{padding-inline:12px}
+}
+@media(max-width:360px){.actions a{font-size:14px}.actions .button{gap:6px;padding-inline:9px}}

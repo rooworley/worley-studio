@@ -59,3 +59,7 @@ document.addEventListener('click', event => {
     click_location: section?.id || section?.tagName.toLowerCase()
   });
 });
+
+const treat = document.querySelector('#treat');
+document.querySelector('.pup')?.addEventListener('click', () => treat.showModal());
+treat?.addEventListener('click', () => treat.close());
