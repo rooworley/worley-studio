@@ -61,7 +61,7 @@ document.addEventListener('click', event => {
 });
 
 const treat = document.querySelector('#treat');
-document.querySelectorAll('.pup, .trail button').forEach(button => {
+document.querySelectorAll('.pup').forEach(button => {
   button.addEventListener('click', () => treat.showModal());
 });
 treat?.addEventListener('click', () => treat.close());
