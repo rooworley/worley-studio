@@ -238,7 +238,7 @@
 }</script>
   <meta name="theme-color" content="#faf7ee">
   <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=framed2">
+  <link rel="stylesheet" href="/styles.css?v=kow3">
   <script defer src="/studio.js?v=gilded1"></script>
 </head>
 <body id="top" class="studio-home">
@@ -339,6 +339,15 @@
     <div class="portraits">
       <div class="frame mainpic"><img src="/brooke-worley-portrait.webp" alt="Brooke Worley" width="1086" height="1448" loading="lazy"></div>
       <aside class="assistant" aria-label="Meet my office assistant">
+        <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+          <filter id="kow-light" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+              <feFuncR type="gamma" amplitude="1" exponent=".69"/>
+              <feFuncG type="gamma" amplitude="1" exponent=".69"/>
+              <feFuncB type="gamma" amplitude="1" exponent=".69"/>
+            </feComponentTransfer>
+          </filter>
+        </svg>
         <button class="frame pup" type="button" aria-label="Give Kow a treat" aria-haspopup="dialog"><img src="/kow.jpg" alt="Kow in her green bandana at the park" width="408" height="408" loading="lazy"></button>
         <div>
           <h3>Kow <span>Office Assistant</span></h3>
