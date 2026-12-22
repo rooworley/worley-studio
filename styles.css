@@ -76,11 +76,26 @@ button, summary, select { cursor: pointer; }
 .button span, .outline span, .text-link span { font: 400 1.3em/1 Arial, sans-serif; }
 .text-link { gap: 11px; padding-block: 6px; border-bottom: 1px solid; }
 .landscape {
-  background: linear-gradient(90deg, #fbf4e6b5, #fbf4e68c 38%, transparent 60%),
-              url("/rainier.webp") center 52% / cover no-repeat, #eee4d2;
+  --size: clamp(32px,4.5vw,84px);
+  --lip: calc(.56 * var(--size));
+  --opening: calc(100% - 2 * var(--lip));
+  --wash: linear-gradient(90deg, #fbf4e6b5, #fbf4e68c 38%, transparent 60%);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(#faefda, #faefda) center / var(--opening) calc(100% - var(--size)) no-repeat;
   display: grid;
   align-items: center;
-  min-height: clamp(510px, 43vw, 880px);
+  min-height: max(510px, calc(42.64vw + .94 * var(--lip)));
+}
+/* Anchor the complete print just under the inner rim, clear of the open carving. */
+.landscape::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: auto var(--lip) calc(.43 * var(--size));
+  aspect-ratio: 1921 / 819;
+  background: var(--wash), url("/rainier.webp") center / contain no-repeat;
 }
 .intro-copy { padding-block: 70px 84px; }
 .location, .label {
@@ -193,12 +208,11 @@ dd { margin: 0; font-weight: 650; }
 .studies .trade, .studies .cafe, .studies .study-card { font: 18px/1.55 "Hanken Grotesk",sans-serif; }
 @media (min-width: 1740px) {
   .intro-copy, .mast-inner { width: min(86%,2100px); }
-  .landscape { background-image: linear-gradient(90deg,#fbf4e6b5, #fbf4e68c 40%,transparent 63%), url("/rainier.webp"); }
 }
 @media (max-width: 1000px) {
   :root { --edge: 5vw; }
   .services article { padding-inline: 18px; }
-  .landscape { background-position: 44% 50%; }
+
   .lead { max-width: 46vw; }
   .split { grid-template-columns: 1fr; gap: 34px; }
   .biography { gap: 5vw; }
@@ -221,17 +235,16 @@ dd { margin: 0; font-weight: 650; }
   .assistant { gap: 14px; margin-top: 16px; }
   .lead { max-width: 52vw; }
   .landscape h1 { font-size: 8.55vw; }
-  .landscape { background-image: linear-gradient(90deg,#faf2dfea, #faf2dfbc 48%,transparent 81%),url("/rainier.webp"); background-position: 50% 50%; }
+  .landscape { --wash: linear-gradient(90deg,#faf2dfea, #faf2dfbc 48%,transparent 81%); }
 }
 @media (max-width: 650px) {
   :root { --edge: 6vw; }
   .landscape {
-    background: linear-gradient(to bottom,#faefda 0%,#faefda 47.5%,transparent 60%),
-                url("/rainier.webp") 83% bottom / auto 53% no-repeat, #faefda;
+    --wash: linear-gradient(transparent, transparent);
     display: block;
     min-height: 0;
   }
-  .intro-copy { padding: 48px 0 clamp(270px,62vw,341px); }
+  .intro-copy { padding: 48px 0 calc(42.64vw + 20px); }
   h1, .landscape h1 { font-size: clamp(56px, 15.7vw, 91px); }
   .lead { max-width: 27em; margin: 18px 0 25px; font-size: 19px; }
   .actions { gap: 20px; }
@@ -280,13 +293,15 @@ dialog{color:#542b13;background:repeating-linear-gradient(177deg,#7941180c 0px,t
 dialog::backdrop{background:#0a211db3}dialog button{position:absolute;right:7px;top:2px;background:none;border:0;font-size:26px}dialog p{margin:15px 0}dialog small{font-size:12px}
 .studio-home #about { clip-path: inset(0 -100vmax); padding-block: max(54px,5vw); }
 .mainpic img { object-position:center 12%; }
-.landscape { position:relative; isolation:isolate; overflow:hidden; }
+@media (max-width: 1180px) {
+  .landscape::before { mask-image: linear-gradient(transparent, black 17%); }
+}
 /* cgordon8527, Pixabay Content License
    https://pixabay.com/photos/frame-ornate-gold-picture-2546793/
    Transparent PNG optimized for the web. Keep the four carved corners intact. */
 .landscape::after {
   content:""; position:absolute; pointer-events:none;
-  --size:clamp(32px,4.5vw,84px);
+
   inset:calc(-.21 * var(--size)) calc(-.27 * var(--size)) calc(-.31 * var(--size)) calc(-.23 * var(--size));
   border:var(--size) solid transparent;
   border-image:url("/gilt.webp") 270 260 280 260 round;
@@ -294,7 +309,7 @@ dialog::backdrop{background:#0a211db3}dialog button{position:absolute;right:7px;
 }
 @media(max-width:800px){
   .mainpic{max-width:320px}.assistant{gap:12px}.pup{width:90px}
-  .landscape::after{--size:23px}
+  .landscape{--size:23px}
   .intro-copy{padding-top:54px;width:calc(100% - 68px)}
 }
 @media(max-width:390px){.actions{gap:12px;flex-wrap:wrap}.actions .button{padding-inline:12px}}
