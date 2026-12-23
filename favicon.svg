@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 50" fill="none" stroke="#173e36" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
-  <style>
-    @media (prefers-color-scheme: dark) {
-      path { stroke: #fff1d3; }
-      circle { fill: #f6ab75; }
-    }
-  </style>
-  <circle cx="38" cy="13" r="8" fill="#b55738" stroke="none"/>
-  <path d="M3 37 22 13l6 8 4-4 7 10 6-6 16 16H3ZM14 24l6-2 3 4 3-7m-3 18 9-12 8 12m-30 5h26m7 0h10m-32 4h22"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="#123c34">
+  <title>WS</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #fff1d3; } }</style>
+  <path d="M0 14h15v3h-4l5 21 5-17-1-4h-3v-3h14v3h-4l5 21 5-21h-4v-3h11v3h-3l-9 33h-4l-6-22-6 22h-4L3 17H0Z"/>
+  <path d="M61 14v10h-3c-1-5-3-7-7-7-3 0-5 2-5 5 0 7 17 7 17 18 0 7-5 11-12 11-4 0-6-1-8-2l-1 1h-2V39h3c1 5 4 8 8 8s6-2 6-5c0-7-17-7-17-18 0-7 5-11 11-11 4 0 6 1 7 2l1-1Z"/>
 </svg>
