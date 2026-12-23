@@ -271,9 +271,6 @@ dd { margin: 0; font-weight: 650; }
   *, *::before, *::after { transition: none !important; }
 }
 
-.studio-home .mast{background:#123c34;color:#fff3d7}
-.studio-home #navigation .outline{border-color:#efce92}
-.studio-home #navigation a:hover{color:#ffda99}
 .studio-home .gallery{background:#efe2cf}
 .studio-home #about{background:#dae3d7;box-shadow:0 0 0 100vmax #dae3d7;color:var(--ink)}
 .frame{position:relative;display:block;filter:drop-shadow(3px 7px 6px #1b0b034a) drop-shadow(1px 2px 1px #1b0b0359);border:0;background:none;padding:0}
@@ -354,3 +351,28 @@ body.studio-home{background-color:#faf6eb;background-image:var(--grain)}
 @media(max-width:720px){.walnut h2{font-size:clamp(44px,11vw,63px)}}
 @media(min-width:721px) and (max-width:1000px){.walnut .split{grid-template-columns:1fr 1.3fr}}
 :root{--grain:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzAiIGhlaWdodD0iMTcwIj48ZmlsdGVyIGlkPSJuIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NiIgbnVtT2N0YXZlcz0iMyIgc3RpdGNoVGlsZXM9InN0aXRjaCIvPjwvZmlsdGVyPjxyZWN0IG9wYWNpdHk9Ii4wODUiIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbHRlcj0idXJsKCNuKSIvPjwvc3ZnPg==")}
+/* Painted four-step cornice */
+.mast, .studio-home .mast {
+  --step:clamp(5px,.52vw,10px);
+  color:#173d36;
+  background:linear-gradient(110deg,#ffffff36,transparent 50%,#7262500d),
+             linear-gradient(#ece9e1,#fcfbf6 40%,#f8f6ef 82%,#fffef9);
+  border:0;
+  box-shadow:0 3px 4px #3e301b33,0 9px 15px -6px #392c1c52;
+}
+.mast::after {
+  content:"";display:block;height:calc(var(--step)*3);
+  background:linear-gradient(105deg,#fff4,transparent 57%,#4233210c),
+    linear-gradient(#aaa79f 0,#cecbc3 16%,#efece5 57%,#fffefa 93%,#fff 100%)
+    top / 100% var(--step) repeat-y;
+  border-bottom:2px solid #faf8f2;
+}
+.mast .signature {text-shadow:0 1px white}
+.mast .toggle {color:inherit}
+.mast #navigation .outline,.studio-home #navigation .outline {border-color:#886849;background:#fffdf74d;box-shadow:0 1px 1px #59432d1a,inset 0 1px white}
+.mast #navigation a:hover,.studio-home #navigation a:hover {color:#8b492c}
+.mast #navigation .outline:hover {color:white;background:#734326;box-shadow:none}
+@media(min-width:801px){.mast .mast-inner{min-height:clamp(76px,5.9vw,100px)}}
+@media(max-width:800px){.mast .mast-inner{min-height:64px;padding-block:10px}}
+body:not(.studio-home) .mast .outline span {font-size:0;width:16px;height:16px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14L14 2M3 2H14V13' stroke='black' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") center/contain no-repeat}
+.studio-home #main { padding-top:clamp(20px,2.25vw,40px); }
