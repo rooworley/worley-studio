@@ -240,6 +240,14 @@
   <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v=forest">
   <script defer src="/studio.js?v=forest"></script>
+  <style>
+    .gallery .example { align-items: center; gap: 26px; }
+    .gallery .example .label { margin-top: 0; }
+    .example p:not(.label) { color: #364e47; margin: 14px 0 18px; text-wrap: pretty; }
+    @media (min-width: 801px) {
+      .gallery .example { grid-template-columns: 1.5fr 1fr; gap: 5vw; }
+    }
+  </style>
 </head>
 <body id="top" class="studio-home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -311,27 +319,18 @@
 
   <section id="work" class="gallery section">
     <div class="container">
-      <div class="section-heading"><h2>Selected work</h2><a class="text-link" href="/concepts">All design concepts <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span></a></div>
-      <div class="pair">
-        <article>
-          <a class="sample" href="/rainy-resale-mockup-december.jpg" aria-label="Enlarge the Rainy Resale website preview">
-            <img src="/rainy-resale-mockup-december.jpg" loading="lazy" width="1218" height="736" alt="Rainy Resale website preview">
-          </a>
-          <p class="label">Personal project · Web &amp; branding</p>
-          <h3>Rainy Resale</h3>
-          <p>An early example from one of my small business projects for Rainy Resale. This site was meant to provide credibility to wholesale suppliers and distributors as a selling partner.</p>
-          <a class="text-link" href="/rainy-resale-mockup-december.jpg">View the website preview <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span></a>
-        </article>
-        <article>
+      <div class="section-heading"><h2>Single page design examples</h2><a class="text-link" href="/concepts">All design concepts <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span></a></div>
+      <article class="pair example">
           <a class="sample" href="/concepts#landscaping" aria-label="Explore the Neighbor Landscaping concept">
-            <img src="/neighbor-landscaping.jpg" width="1218" height="736" loading="lazy" alt="Neighbor Landscaping homepage with a quote request and yard care services">
+            <img src="/neighbor-landscaping.jpg?v=bungalow" width="1218" height="736" loading="lazy" alt="Neighbor Landscaping homepage with an illustrated Tacoma bungalow and striped lawn">
           </a>
+        <div>
           <p class="label">Design concept · Web &amp; copy</p>
           <h3>Neighbor Landscaping</h3>
-          <p>For this fictional Tacoma yard service, I put the details I’d want to know as a dog owner right alongside the services. Is the crew comfortable with dogs? Will they close the gate?</p>
+          <p>For this fictional Tacoma yard crew, I paired a sunny bungalow with a quote form you can fill out like a postcard. My favorite detail as a dog owner? “We latch the gate.”</p>
           <a class="text-link" href="/concepts#landscaping">Explore the concept <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 14L14 2M3 2H14V13"/></svg></span></a>
-        </article>
-      </div>
+        </div>
+      </article>
     </div>
   </section>
 
