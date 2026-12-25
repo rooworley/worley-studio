@@ -376,3 +376,41 @@ body.studio-home{background-color:#faf6eb;background-image:var(--grain)}
 @media(max-width:800px){.mast .mast-inner{min-height:64px;padding-block:10px}}
 body:not(.studio-home) .mast .outline span {font-size:0;width:16px;height:16px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 14L14 2M3 2H14V13' stroke='black' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") center/contain no-repeat}
 .studio-home #main { padding-top:clamp(20px,2.25vw,40px); }
+.colophon,.studio-home .colophon {
+  --step:clamp(5px,.52vw,10px);
+  color:#173d36;
+  background:linear-gradient(115deg,#ffffff70,transparent 56%,#8b775916),
+             linear-gradient(#e6e1d7,#f9f7f0 34%,#f0ede4 76%,#d1cbbf);
+  border-top:1px solid #72644d;
+  box-shadow:0 -3px 6px #1d0f0922;
+}
+.colophon::before {
+  content:"";display:block;
+  height:calc(3 * var(--step));
+  background:linear-gradient(95deg,#fff4,transparent 60%,#55462b14),
+    linear-gradient(#fffef9,#edeae3 38%,#c9c3b7 88%,#aaa598) top/100% var(--step) repeat-y;
+  border-top:1px solid #fffdf9;
+}
+.colophon .bottom{border:0;padding-block:23px 25px;gap:16px 30px}
+.colophon .bottom nav{gap:8px clamp(16px,2.3vw,42px)}
+.colophon .bottom nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:560;font-size:15px}
+.colophon .bottom nav a:hover{color:#863f23;text-decoration:underline}
+.colophon .bottom nav a:last-child{color:#81462a}
+.colophon .imprint{display:grid;gap:5px;font-size:13px}
+.colophon .signature{font-size:35px;justify-self:start}
+.colophon::after{
+ content:"";display:block;height:clamp(108px,11.5vw,218px);
+ background:linear-gradient(#30241885,transparent 9%),url("/limestone.webp") center 52%/cover;
+ border-top:2px solid #645a50;
+ box-shadow:0 -1px #fffef9,0 -4px #eeeae0,0 -6px #fffefa,0 -7px #a8a194,0 -10px #eeeae2,0 -11px white,0 -12px #ada598;
+}
+@media(max-width:970px){
+ .colophon .bottom{flex-direction:column;align-items:center;text-align:center;gap:12px}
+ .colophon .signature{justify-self:center}
+ .colophon .bottom nav{justify-content:center;gap:0 22px}
+}
+@media(max-width:640px){
+ .colophon .bottom nav{max-width:340px}
+ .colophon .bottom nav a{font-size:14px}
+ .colophon::after{height:92px}
+}
